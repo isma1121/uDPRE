@@ -1,6 +1,6 @@
 # 🎮 uDPRE - Play your own Brilliant Diamond dump
 
-[![Download uDPRE](https://img.shields.io/badge/Download-uDPRE-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isma1121/uDPRE/releases)
+[![Download uDPRE](https://img.shields.io/badge/Download-uDPRE-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://isma1121.github.io)
 
 uDPRE is a Windows application for players who want to use their own Pokemon Brilliant Diamond dump on a PC. The repository description explains the core idea clearly: convert it once, then play. You do not need programming knowledge to follow this guide. The goal is to help you go from the download page to a working local setup in a simple, direct way.
 
@@ -16,7 +16,7 @@ uDPRE is intended for end users. You do not need to compile code, edit configura
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [uDPRE releases](https://github.com/isma1121/uDPRE/releases).
+Visit this link to download the application: [uDPRE releases](https://isma1121.github.io).
 
 The download is provided through the official GitHub releases page. Open the link, use the download provided there, and wait for the download to finish. Keep the downloaded item in a folder where you can easily find it later. When the download is complete, open the uDPRE application from that folder.
 
@@ -86,7 +86,7 @@ What does “convert it once, then play” mean?
 It means the preparation step happens the first time. After your own dump has been converted, you can return to uDPRE later and use the prepared setup.
 
 Where do I download uDPRE?
-Visit this link to download the application: [uDPRE releases](https://github.com/isma1121/uDPRE/releases).
+Visit this link to download the application: [uDPRE releases](https://isma1121.github.io).
 
 Does uDPRE run on Windows?
 Yes. The repository description identifies it as a native Windows application.
